@@ -13,8 +13,8 @@
 
 <body>
     <header>
-        <a href="#inicio">CS.</a>
-        <nav>
+        <a href="#inicio" class="logo">CS.</a>
+        <nav aria-label="Principal">
             <ul>
                 <li><a href="#inicio">Início</a></li>
                 <li><a href="#habilidade">Habilidade</a></li>
@@ -23,22 +23,27 @@
                 <li><a href="#contato">Contato</a></li>
             </ul>
         </nav>
+        <div class="progresso" aria-hidden="true"></div>
     </header>
     <main>
         <section id="inicio">
-            <img src="foto.jpg" alt="Foto de Carlos Santos">
-            <div>
-                <p>Olá, eu sou</p>
+            <div class="mural" aria-hidden="true"></div>
+            <div class="retrato">
+                <img src="foto.jpg" alt="Foto de Carlos Santos">
+                <span aria-hidden="true">CS.</span>
+            </div>
+            <div class="apresentacao">
+                <p class="ola">Olá, eu sou</p>
                 <h1>Carlos Santos</h1>
-                <p>→ <span id="texto-animado">Desenvolvedor web</span></p>
-                <p>Estudante de Ciência da Computação no IESB, em busca de estágio em T.I. Estou aprendendo
+                <p class="papel">→ <span id="texto-animado">Desenvolvedor web</span></p>
+                <p class="bio">Estudante de Ciência da Computação no IESB, em busca de estágio em T.I. Estou aprendendo
                     desenvolvimento web e construindo meus primeiros projetos.</p>
             </div>
         </section>
         <section id="habilidade">
             <h2>Habilidades</h2>
-            <p>Minhas habilidades de desenvolvimento</p>
-            <ul>
+            <p class="intro">Minhas habilidades de desenvolvimento</p>
+            <ul class="pecas">
                 <li>HTML5</li>
                 <li>CSS3</li>
                 <li>JavaScript (aprendendo)</li>
@@ -52,33 +57,41 @@
         </section>
         <section id="projeto">
             <h2>Projetos</h2>
-            <article>
-                <h3>portfólio</h3>
-                <p>Site que reúne minhas habilidades, formação e projetos, feito por mim para mostrar o que estou
+            <article class="projeto">
+                <div class="janela" aria-hidden="true">
+                    <div class="barra"><i></i><i></i><i></i></div>
+                    <div class="tela"><b></b><b></b><b></b><b></b><b></b><b></b></div>
+                </div>
+                <div>
+                    <h3>portfólio</h3>
+                    <p>Site que reúne minhas habilidades, formação e projetos, feito por mim para mostrar o que estou
                     aprendendo em desenvolvimento web.</p>
-                <a href="https://github.com/Carlos0Santos/portfolio" target="_blank" rel="noopener noreferrer">Ver
+                    <a class= "botao" href="https://github.com/Carlos0Santos/portfolio" target="_blank" rel="noopener noreferrer">Ver
                     código no GitHub</a>
+                </div>
             </article>
         </section>
         <section id="formacao">
             <h2>Formação e Certificados</h2>
-            <article>
-                <p>IESB</p>
-                <span>2029 (previsão)</span>
+            <article class="curso">
+                <p class="faculdade">IESB</p>
+                <span class="previsao">2029 (previsão)</span>
                 <h3>Ciência da Computação - Bacharelado</h3>
-                <p>2026 a 2029</p>
+                <p class="periodo">2026 a 2029</p>
+                <div class="linha" aria-hidden="true"></div>
             </article>
         </section>
         <section id="contato">
             <h2>Contato</h2>
-            <p>Estou em busca de oportunidades para colocar meus conhecimentos em prática, contribuir com projetos e
-                crescer profissionalmente.Vamos coversar? </p>
-            <ul>
+            <p class="intro">Estou em busca de oportunidades para colocar meus conhecimentos em prática, contribuir com projetos e
+                crescer profissionalmente. Vamos conversar?</p>
+            <ul class="canais">
                 <li><a href="mailto:dev.carlosdaniell@gmail.com">E-mail</a></li>
                 <li><a href="https://github.com/Carlos0Santos" target="_blank" rel="noopener noreferrer">GitHub</a></li>
                 <li><a href="https://www.linkedin.com/in/carlos-santos-5b6924436/" target="_blank"
                         rel="noopener noreferrer">LinkedIn</a></li>
             </ul>
+            <button type="button" id="copiar">Copiar e-mail</button>
         </section>
     </main>
     <footer>
