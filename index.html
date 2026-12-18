@@ -4,8 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfólio de Carlos Santos, estudante de Ciência da Computação no IESB, com projetos e conhecimentos em desenvolvimento web.">
+    <meta name="description"
+        content="Portfólio de Carlos Santos, estudante de Ciência da Computação no IESB, com projetos e conhecimentos em desenvolvimento web.">
     <title>Carlos Santos | Portfólio</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
@@ -14,133 +16,158 @@
 </head>
 
 <body>
+    <div id="topo"></div>
+
     <header>
-        <a href="#inicio" class="logo">CS.</a>
-        <nav aria-label="Principal">
+        <a href="#topo" class="logo">CS.</a>
+
+        <nav aria-label="Navegação principal">
             <ul>
-                <li><a href="#inicio">Início</a></li>
+                <li><a href="#topo">Início</a></li>
                 <li><a href="#habilidades">Habilidades</a></li>
                 <li><a href="#projetos">Projetos</a></li>
                 <li><a href="#formacao">Formação</a></li>
                 <li><a href="#contato">Contato</a></li>
             </ul>
         </nav>
+
         <div class="progresso" aria-hidden="true"></div>
     </header>
+
     <main>
-        <section id="inicio">
-            <div class="mural" aria-hidden="true"></div>
+        <section id="inicio" aria-labelledby="titulo-inicio">
             <div class="retrato">
-                <img src="foto.jpg" alt="Foto de Carlos Santos">
+                <img src="foto.jpg" alt="Foto de Carlos Santos" width="280" height="280">
             </div>
+
             <div class="apresentacao">
                 <p class="ola">Olá, eu sou</p>
-                <h1>Carlos Santos</h1>
+                <h1 id="titulo-inicio">Carlos Santos</h1>
                 <p class="papel">→ <span id="texto-animado">Desenvolvedor web</span></p>
-                <p class="bio">Estudante de Ciência da Computação no IESB, em busca de estágio em T.I. Estou aprendendo
-                    desenvolvimento web e construindo meus primeiros projetos.</p>
+                <p class="bio">
+                    Estudante de Ciência da Computação no IESB, em busca de estágio em T.I. Estou aprendendo
+                    desenvolvimento web e construindo meus primeiros projetos.
+                </p>
             </div>
         </section>
-        <section id="habilidades">
-            <h2>Habilidades</h2>
+
+        <section id="habilidades" aria-labelledby="titulo-habilidades">
+            <h2 id="titulo-habilidades">Habilidades</h2>
             <p class="intro">Minhas habilidades de desenvolvimento</p>
+
             <ul class="pecas">
                 <li>
                     <span>HTML5</span>
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
-                        alt="Logo HTML5">
+                        alt="" loading="lazy" decoding="async">
                 </li>
                 <li>
                     <span>CSS3</span>
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
-                        alt="Logo CSS3">
+                        alt="" loading="lazy" decoding="async">
                 </li>
                 <li>
                     <span>JavaScript (aprendendo)</span>
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
-                        alt="Logo JavaScript (aprendendo)">
+                        alt="" loading="lazy" decoding="async">
                 </li>
                 <li>
                     <span>C</span>
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="Logo C">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg"
+                        alt="" loading="lazy" decoding="async">
                 </li>
                 <li>
                     <span>Python</span>
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
-                        alt="Logo Python">
+                        alt="" loading="lazy" decoding="async">
                 </li>
                 <li>
                     <span>SQL</span>
                     <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/svgs/solid/database.svg"
-                        alt="Logo SQL">
+                        alt="" loading="lazy" decoding="async">
                 </li>
                 <li>
                     <span>MySQL (aprendendo)</span>
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
-                        alt="Logo MySQL (aprendendo)">
+                        alt="" loading="lazy" decoding="async">
                 </li>
                 <li>
                     <span>Git</span>
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
-                        alt="Logo Git">
+                        alt="" loading="lazy" decoding="async">
                 </li>
                 <li>
                     <span>GitHub</span>
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
-                        alt="Logo GitHub">
+                        alt="" loading="lazy" decoding="async">
                 </li>
             </ul>
         </section>
-        <section id="projetos">
-            <h2>Projetos</h2>
+
+        <section id="projetos" aria-labelledby="titulo-projetos">
+            <h2 id="titulo-projetos">Projetos</h2>
+
             <div class="lista-projetos">
                 <article class="projeto">
-                    <img class="projeto-imagem" src="portfolio.png" alt="Prévia do meu portfólio">
-                    <div class="projeto-conteudo">
+                    <img class="projeto-imagem" src="portfolio.png" alt="Prévia visual do meu portfólio"
+                        loading="lazy" decoding="async">
 
+                    <div class="projeto-conteudo">
                         <h3>Portfólio</h3>
-                        <p>Site que reúne minhas habilidades, formação e projetos, feito por mim para mostrar o que
-                            estou
-                            aprendendo em desenvolvimento web.</p>
+                        <p>
+                            Site que reúne minhas habilidades, formação e projetos, feito por mim para mostrar o que
+                            estou aprendendo em desenvolvimento web.
+                        </p>
+
                         <ul class="tecnologias">
                             <li>HTML</li>
                             <li>CSS</li>
                             <li>JavaScript</li>
                         </ul>
+
                         <a class="botao" href="https://github.com/Carlos0Santos/portfolio" target="_blank"
-                            rel="noopener noreferrer">Ver
-                            código no GitHub</a>
+                            rel="noopener noreferrer">Ver código no GitHub</a>
                     </div>
                 </article>
             </div>
         </section>
-        <section id="formacao">
-            <h2>Formação e Certificados</h2>
+
+        <section id="formacao" aria-labelledby="titulo-formacao">
+            <h2 id="titulo-formacao">Formação e Certificados</h2>
+
             <article class="curso">
                 <p class="faculdade">IESB</p>
                 <span class="previsao">2029 (previsão)</span>
                 <h3>Ciência da Computação - Bacharelado</h3>
                 <p class="periodo">2026 a 2029</p>
-                <div class="linha" aria-hidden="true"></div>
             </article>
         </section>
-        <section id="contato">
-            <h2>Contato</h2>
-            <p class="intro">Estou em busca de oportunidades para colocar meus conhecimentos em prática, contribuir com
-                projetos e
-                crescer profissionalmente. Vamos conversar?</p>
+        
+        <section id="contato" aria-labelledby="titulo-contato">
+            <h2 id="titulo-contato">Contato</h2>
+            <p class="intro">
+                Estou em busca de oportunidades para colocar meus conhecimentos em prática, contribuir com projetos e
+                crescer profissionalmente. Vamos conversar?
+            </p>
             <ul class="canais">
                 <li><a href="mailto:dev.carlosdaniell@gmail.com">E-mail</a></li>
-                <li><a href="https://github.com/Carlos0Santos" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://github.com/Carlos0Santos" target="_blank"
+                        rel="noopener noreferrer">GitHub</a></li>
                 <li><a href="https://www.linkedin.com/in/carlos-santos-5b6924436/" target="_blank"
                         rel="noopener noreferrer">LinkedIn</a></li>
             </ul>
-            <button type="button" id="copiar">Copiar e-mail</button>
+            <a href="CV _CarlosDaniel.pdf" download class="botao-cv">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3v12m-5-5 5 5 5-5"></path>
+                    <path d="M5 19h14"></path>
+                </svg>
+                Baixar CV
+            </a>
         </section>
     </main>
     <footer>
         <p>© 2026 Carlos Santos - Todos os direitos reservados</p>
     </footer>
 </body>
-
 </html>
