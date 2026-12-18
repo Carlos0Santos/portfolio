@@ -43,8 +43,11 @@ section h2{font-size: 2.5rem; color: #a855f7; margin-bottom: 8px;}
 #habilidades{ background-color: #211438; padding: 80px 100px;}
 #habilidades p { color: #c4b5fd; margin-bottom: 32px;}
 #habilidades .pecas{ display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 16px; list-style: none; max-width: 900px; padding: 0; margin: 0;}
-#habilidades li{ background-color: #1a1230; border: 1px solid #2d2150; border-radius: 12px; padding: 24px 16px; text-align: center; font-weight: 600; transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s;}
+#habilidades li{ display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; background-color: #1a1230; border: 1px solid #2d2150; border-radius: 12px; padding: 24px 16px; text-align: center; font-weight: 600; transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s;}
+#habilidades li img { width: 55px; height: 55px; object-fit: contain;}
 #habilidades li:hover{ border-color: #a855f7; transform: translateY(-4px); box-shadow: 0 8px 24px rgba(168, 85, 247, 0.2);}
+/* SQL e GitHub em branco */
+#habilidades .pecas li:nth-child(6) img, #habilidades .pecas li:nth-child(9) img { filter: brightness(0) invert(1);}
 
 /* Projetos */
 
@@ -77,13 +80,19 @@ section h2{font-size: 2.5rem; color: #a855f7; margin-bottom: 8px;}
 /* Contato */
 
 #contato{ background-color: #1b102b; }
+#contato p { max-width: 750px; line-height: 1.7;}
 .canais{ display: flex; flex-direction: column; list-style: none; padding: 0; margin: 30px 0; max-width: 900px;}
 .canais a{ color: #c4b5fd; display: block; padding: 18px 12px; font-size: 2.5rem; font-weight: 700; transition: 0.35s; text-decoration: none;}
-.canais a:hover{ background-color: #05020a; color: #a855f7; padding-left: 24px;}
+.canais a:hover{ background-color: #300e64; color: #c084fc; padding-left: 24px;}
 .canais a:visited { color: #c4b5fd;}
 .canais li{ border-top: 1px solid #4c3575;}
 .canais li:last-child{ border-bottom: 1px solid #4c3575 ;}
 .canais a:link,.canais a:visited { color: #c4b5fd; text-decoration: none;}
+
+/* RodaPé */
+
+footer{ background-color: #100a1a; padding: 24px 100px;}
+footer p{ color: #f5f5f5; font-size: 0.9rem; margin: 0;}
 
 /* Ajuste q eu fiz para deixar equilibrado o inicio e os outro */
 
@@ -93,3 +102,62 @@ section h2{font-size: 2.5rem; color: #a855f7; margin-bottom: 8px;}
 #projetos .projeto { grid-template-columns: 1.1fr 0.9fr; min-height: 420px; width: 100%;}
 .projeto-imagem { height: 100%; min-height: 420px; object-fit: cover;}
 .projeto-conteudo { padding: 32px;}
+
+/* Para Mobile */
+
+@media (max-width: 600px) {
+    /* Cabeçalho */
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        padding: 12px 10px;
+    }
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 4px;
+        padding: 0;
+        margin: 0;
+    }
+    nav a { 
+        font-size: 0.75rem; padding: 6px 8px;}
+
+    /* Seção Início */
+
+    #inicio { flex-direction: column; align-items: center; min-height: auto; padding: 70px 20px 50px; gap: 30px;}
+    #inicio img { width: 200px; height: 200px;}
+    #inicio .apresentacao { text-align: center;}
+    #inicio h1 { font-size: 2.5rem;}
+
+    /* Seção Habilidades */
+
+#habilidades { padding: 60px 20px;}
+#habilidades { width: 100%; box-sizing: border-box; padding: 60px 20px;}
+
+ /* Seção Projetos */
+
+#projetos { padding: 60px 20px; min-height: auto;}
+.lista-projetos { grid-template-columns: 1fr; width: 100%;}
+#projetos .projeto { grid-template-columns: 1fr; min-height: auto; width: 100%; box-sizing: border-box; padding: 16px; gap: 20px;}
+.projeto-imagem { width: 100%; height: 180px; min-height: 180px; object-fit: contain;}
+.projeto-conteudo { padding: 10px;}
+
+/* Seção Formação */
+
+#formacao { padding: 60px 20px; width: 100%; box-sizing: border-box;}
+#formacao h2 { font-size: 2rem; line-height: 1.3;}
+.curso { width: 100%; max-width: none; box-sizing: border-box; padding: 20px;}
+.curso h3 { font-size: 1.25rem; line-height: 1.5;}
+.previsao { position: static; display: inline-block; margin-bottom: 20px;}
+.faculdade { font-size: 0.95rem;}
+.periodo { font-size: 0.9rem;}
+
+/* Seção Contato */
+
+#contato { width: 100%; box-sizing: border-box; padding: 60px 20px;}
+#contato h2 { font-size: 2rem;}
+#contato p { width: 100%; max-width: none; font-size: 0.95rem; line-height: 1.7;}
+.canais { width: 100%; max-width: none;}
+.canais a { font-size: 1.8rem; padding: 16px 10px;}
+}
